@@ -30,7 +30,7 @@ Drop the trigger from `maintain` (its description can keep the word — descript
 
 ## How it was found
 
-Running [skillsmith](https://github.com/toddegray/skillsmith) (a standalone lint/score/graph tool for SKILL.md directories) against `skills/`:
+Running [SkillSmith](https://github.com/toddegray/SkillSmith) (a standalone lint/score/graph tool for SKILL.md directories) against `skills/`:
 
 ```
 $ skillsmith lint skills/
