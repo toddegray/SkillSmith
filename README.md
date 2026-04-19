@@ -129,7 +129,7 @@ Tune the rubric by editing [src/score.ts](src/score.ts) — everything lives in 
 | M1   | warn     | Skill directory not in `manifest.json` |
 | M2   | warn     | `manifest.json` entry points to missing file |
 | R1   | warn     | Skill name not referenced in `RESOLVER.md` |
-| X1   | warn     | Duplicate trigger across skills (MECE violation) |
+| X1   | warn     | Duplicate trigger across skills (MECE violation). Router→delegate pairs (where one skill's description says "router/delegates/dispatcher" and it `chain_with`s or body-references the other) are exempt. |
 | X2   | warn     | Broken relative link in skill body |
 
 ## Why skillsmith?

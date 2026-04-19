@@ -209,6 +209,11 @@ export function lint(rootPath: string): LintReport {
   }
 
   // MECE — duplicate triggers.
+  // We skip duplicates that follow the valid "router → delegate" pattern:
+  // one skill is a thin router (per its description) and references the other
+  // via chain_with or body text. Agents rely on this pattern — the router
+  // catches the trigger, then hands off to the specialist.
+  const skillByName = new Map(skills.map((s) => [s.dirName, s]));
   const triggerMap = new Map<string, string[]>();
   for (const skill of skills) {
     const triggers = Array.isArray(skill.frontmatter.triggers)
@@ -223,20 +228,69 @@ export function lint(rootPath: string): LintReport {
     }
   }
   for (const [trigger, owners] of triggerMap) {
-    if (owners.length > 1) {
-      issues.push({
-        code: "X1",
-        severity: "warn",
-        scope: "root",
-        message: `duplicate trigger "${trigger}" claimed by: ${owners.join(", ")}`,
-      });
-    }
+    if (owners.length <= 1) continue;
+    if (isRouterDelegatePair(owners, skillByName)) continue;
+    issues.push({
+      code: "X1",
+      severity: "warn",
+      scope: "root",
+      message: `duplicate trigger "${trigger}" claimed by: ${owners.join(", ")}`,
+    });
   }
 
   return { root: absRoot, skillCount: skills.length, issues, skills };
 }
 
 // --------------------------------------------------------------------------
+
+// A skill is a "router" (or thin dispatcher) if its description says so.
+// We keep the regex intentionally narrow so we don't accidentally silence
+// real MECE violations.
+const ROUTER_RE = /\b(thin\s+router|router|routes\s+to|routes\s+content|delegates?\s+to|delegates?\b|dispatcher|dispatches?\s+to|detects?\s+input\s+type)\b/i;
+
+export function isRouterSkill(skill: ParsedSkill): boolean {
+  const desc =
+    typeof skill.frontmatter.description === "string"
+      ? skill.frontmatter.description
+      : "";
+  return ROUTER_RE.test(desc);
+}
+
+/**
+ * A duplicate trigger across two skills is allowed when one is a router and
+ * either:
+ *   - declares the other in its chain_with, OR
+ *   - references the other skill name in its body.
+ * With more than two owners, every non-router owner must be chained-to by the
+ * router(s). Otherwise it's a real MECE violation.
+ */
+function isRouterDelegatePair(
+  owners: string[],
+  byName: Map<string, ParsedSkill>,
+): boolean {
+  const resolved = owners.map((n) => byName.get(n)).filter(Boolean) as ParsedSkill[];
+  if (resolved.length !== owners.length) return false;
+
+  const routers = resolved.filter(isRouterSkill);
+  if (routers.length === 0) return false;
+
+  const delegates = resolved.filter((s) => !isRouterSkill(s));
+  // Every delegate must be referenced by at least one router.
+  for (const delegate of delegates) {
+    const covered = routers.some((router) => routerReferences(router, delegate.dirName));
+    if (!covered) return false;
+  }
+  return true;
+}
+
+function routerReferences(router: ParsedSkill, delegateName: string): boolean {
+  const chain = Array.isArray(router.frontmatter.chain_with)
+    ? router.frontmatter.chain_with
+    : [];
+  if (chain.includes(delegateName)) return true;
+  const re = new RegExp(`\\b${delegateName.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}\\b`);
+  return re.test(router.body);
+}
 
 function findRelativeLinks(
   body: string,

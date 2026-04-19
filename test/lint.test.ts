@@ -114,3 +114,95 @@ describe("lint", () => {
     expect(goodErrors.length).toBe(0);
   });
 });
+
+// --------------------------------------------------------------------------
+// Router → delegate pattern: dup triggers are allowed when a thin router
+// shares a trigger with the specialist it delegates to.
+// --------------------------------------------------------------------------
+
+import { describe as describe2 } from "bun:test";
+
+describe2("router-delegate MECE exception", () => {
+  const routerRoot = join(tmpdir(), `skillsmith-router-${Date.now()}`);
+
+  beforeAll(() => {
+    mkdirSync(routerRoot, { recursive: true });
+
+    // Router skill whose description explicitly says it delegates.
+    mkdirSync(join(routerRoot, "ingest"), { recursive: true });
+    writeFileSync(
+      join(routerRoot, "ingest", "SKILL.md"),
+      `---
+name: ingest
+description: Route content to specialized ingestion skills. Detects input type and delegates.
+triggers:
+  - "process this meeting"
+chain_with:
+  - meeting-ingest
+---
+
+# Ingest
+Router skill. Hands off to meeting-ingest for meetings.
+`,
+    );
+
+    // Delegate.
+    mkdirSync(join(routerRoot, "meeting-ingest"), { recursive: true });
+    writeFileSync(
+      join(routerRoot, "meeting-ingest", "SKILL.md"),
+      `---
+name: meeting-ingest
+description: Ingest meeting transcripts, enrich attendees
+triggers:
+  - "process this meeting"
+---
+
+# Meeting ingest
+`,
+    );
+
+    // Two non-router skills sharing a trigger — should still fire X1.
+    mkdirSync(join(routerRoot, "a"), { recursive: true });
+    writeFileSync(
+      join(routerRoot, "a", "SKILL.md"),
+      `---
+name: a
+description: First sibling
+triggers:
+  - "shared thing"
+---
+# A
+`,
+    );
+    mkdirSync(join(routerRoot, "b"), { recursive: true });
+    writeFileSync(
+      join(routerRoot, "b", "SKILL.md"),
+      `---
+name: b
+description: Second sibling
+triggers:
+  - "shared thing"
+---
+# B
+`,
+    );
+  });
+
+  afterAll(() => {
+    rmSync(routerRoot, { recursive: true, force: true });
+  });
+
+  test('router + delegate sharing a trigger does NOT emit X1', () => {
+    const report = lint(routerRoot);
+    const x1 = report.issues.filter((i) => i.code === "X1");
+    const routerDup = x1.find((i) => i.message.includes("process this meeting"));
+    expect(routerDup).toBeUndefined();
+  });
+
+  test('two non-router siblings sharing a trigger still emit X1', () => {
+    const report = lint(routerRoot);
+    const x1 = report.issues.filter((i) => i.code === "X1");
+    const plainDup = x1.find((i) => i.message.includes("shared thing"));
+    expect(plainDup).toBeDefined();
+  });
+});
