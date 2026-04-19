@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="712" height="232" viewBox="0 0 712 232">
+<rect width="712" height="232" rx="10" ry="10" fill="#0b0e14"/>
+<rect x="0" y="0" width="712" height="36" rx="10" ry="10" fill="#141925"/>
+<rect x="0" y="26" width="712" height="10" fill="#141925"/>
+<circle cx="18" cy="18" r="6" fill="#f7768e"/>
+<circle cx="38" cy="18" r="6" fill="#e0af68"/>
+<circle cx="58" cy="18" r="6" fill="#9ece6a"/>
+<text x="356" y="22" fill="#6a7080" font-family="'SF Mono', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="12" text-anchor="middle">skillsmith — zsh</text>
+<text x="20" y="48" fill="#9ece6a" font-family="'SF Mono', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="14" font-weight="bold" xml:space="preserve">$ </text>
+<text x="36.8" y="48" fill="#c6cad4" font-family="'SF Mono', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="14" font-weight="bold" xml:space="preserve">skillsmith lint </text>
+<text x="171.2" y="48" fill="#7aa2f7" font-family="'SF Mono', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="14" font-weight="normal" xml:space="preserve">./gbrain/skills</text>
+<text x="20" y="68" fill="#c6cad4" font-family="'SF Mono', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="14" font-weight="normal" xml:space="preserve"></text>
+<text x="20" y="88" fill="#6a7080" font-family="'SF Mono', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="14" font-weight="normal" xml:space="preserve">Skills found: </text>
+<text x="137.60000000000002" y="88" fill="#c6cad4" font-family="'SF Mono', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="14" font-weight="bold" xml:space="preserve">26</text>
+<text x="154.40000000000003" y="88" fill="#6a7080" font-family="'SF Mono', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="14" font-weight="normal" xml:space="preserve">    Errors: </text>
+<text x="255.20000000000005" y="88" fill="#f7768e" font-family="'SF Mono', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="14" font-weight="bold" xml:space="preserve">3</text>
+<text x="263.6" y="88" fill="#6a7080" font-family="'SF Mono', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="14" font-weight="normal" xml:space="preserve">    Warnings: </text>
+<text x="381.20000000000005" y="88" fill="#e0af68" font-family="'SF Mono', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="14" font-weight="bold" xml:space="preserve">5</text>
+<text x="20" y="108" fill="#c6cad4" font-family="'SF Mono', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="14" font-weight="normal" xml:space="preserve"></text>
+<text x="20" y="128" fill="#7aa2f7" font-family="'SF Mono', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="14" font-weight="normal" xml:space="preserve">root</text>
+<text x="20" y="148" fill="#c6cad4" font-family="'SF Mono', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="14" font-weight="normal" xml:space="preserve">  </text>
+<text x="36.8" y="148" fill="#e0af68" font-family="'SF Mono', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="14" font-weight="bold" xml:space="preserve">! </text>
+<text x="53.599999999999994" y="148" fill="#6a7080" font-family="'SF Mono', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="14" font-weight="normal" xml:space="preserve">[X1] </text>
+<text x="95.6" y="148" fill="#c6cad4" font-family="'SF Mono', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="14" font-weight="normal" xml:space="preserve">duplicate trigger &quot;citation audit&quot; claimed by: citation-fixer, maintain</text>
+<text x="20" y="168" fill="#c6cad4" font-family="'SF Mono', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="14" font-weight="normal" xml:space="preserve"></text>
+<text x="20" y="188" fill="#6a7080" font-family="'SF Mono', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="14" font-weight="normal" xml:space="preserve">→ </text>
+<text x="36.8" y="188" fill="#6a7080" font-family="'SF Mono', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="14" font-weight="normal" xml:space="preserve">violates </text>
+<text x="112.4" y="188" fill="#7aa2f7" font-family="'SF Mono', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="14" font-weight="normal" xml:space="preserve">skills/testing/SKILL.md</text>
+<text x="305.6" y="188" fill="#6a7080" font-family="'SF Mono', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="14" font-weight="normal" xml:space="preserve">'s own MECE rule</text>
+</svg>

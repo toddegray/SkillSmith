@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="712" height="472" viewBox="0 0 712 472">
+<rect width="712" height="472" rx="10" ry="10" fill="#0b0e14"/>
+<rect x="0" y="0" width="712" height="36" rx="10" ry="10" fill="#141925"/>
+<rect x="0" y="26" width="712" height="10" fill="#141925"/>
+<circle cx="18" cy="18" r="6" fill="#f7768e"/>
+<circle cx="38" cy="18" r="6" fill="#e0af68"/>
+<circle cx="58" cy="18" r="6" fill="#9ece6a"/>
+<text x="356" y="22" fill="#6a7080" font-family="'SF Mono', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="12" text-anchor="middle">skillsmith — zsh</text>
+<text x="20" y="48" fill="#9ece6a" font-family="'SF Mono', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="14" font-weight="bold" xml:space="preserve">$ </text>
+<text x="36.8" y="48" fill="#c6cad4" font-family="'SF Mono', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="14" font-weight="bold" xml:space="preserve">skillsmith lint </text>
+<text x="171.2" y="48" fill="#7aa2f7" font-family="'SF Mono', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="14" font-weight="normal" xml:space="preserve">./gbrain/skills</text>
+<text x="20" y="68" fill="#c6cad4" font-family="'SF Mono', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="14" font-weight="normal" xml:space="preserve"></text>
+<text x="20" y="88" fill="#c6cad4" font-family="'SF Mono', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="14" font-weight="bold" xml:space="preserve">skillsmith lint — …/gbrain/gbrain/skills</text>
+<text x="20" y="108" fill="#6a7080" font-family="'SF Mono', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="14" font-weight="normal" xml:space="preserve">========================================================</text>
+<text x="20" y="128" fill="#6a7080" font-family="'SF Mono', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="14" font-weight="normal" xml:space="preserve">Skills found: </text>
+<text x="137.60000000000002" y="128" fill="#c6cad4" font-family="'SF Mono', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="14" font-weight="bold" xml:space="preserve">26</text>
+<text x="20" y="148" fill="#6a7080" font-family="'SF Mono', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="14" font-weight="normal" xml:space="preserve">Errors:       </text>
+<text x="137.60000000000002" y="148" fill="#f7768e" font-family="'SF Mono', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="14" font-weight="bold" xml:space="preserve">3</text>
+<text x="20" y="168" fill="#6a7080" font-family="'SF Mono', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="14" font-weight="normal" xml:space="preserve">Warnings:     </text>
+<text x="137.60000000000002" y="168" fill="#e0af68" font-family="'SF Mono', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="14" font-weight="bold" xml:space="preserve">5</text>
+<text x="20" y="188" fill="#c6cad4" font-family="'SF Mono', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="14" font-weight="normal" xml:space="preserve"></text>
+<text x="20" y="208" fill="#7aa2f7" font-family="'SF Mono', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="14" font-weight="normal" xml:space="preserve">skill:install</text>
+<text x="20" y="228" fill="#c6cad4" font-family="'SF Mono', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="14" font-weight="normal" xml:space="preserve">  </text>
+<text x="36.8" y="228" fill="#f7768e" font-family="'SF Mono', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="14" font-weight="bold" xml:space="preserve">✗ </text>
+<text x="53.599999999999994" y="228" fill="#6a7080" font-family="'SF Mono', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="14" font-weight="normal" xml:space="preserve">[F1] </text>
+<text x="95.6" y="228" fill="#c6cad4" font-family="'SF Mono', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="14" font-weight="normal" xml:space="preserve">missing YAML frontmatter (expected --- fenced block at top)</text>
+<text x="20" y="248" fill="#c6cad4" font-family="'SF Mono', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="14" font-weight="normal" xml:space="preserve">  </text>
+<text x="36.8" y="248" fill="#f7768e" font-family="'SF Mono', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="14" font-weight="bold" xml:space="preserve">✗ </text>
+<text x="53.599999999999994" y="248" fill="#6a7080" font-family="'SF Mono', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="14" font-weight="normal" xml:space="preserve">[F2] </text>
+<text x="95.6" y="248" fill="#c6cad4" font-family="'SF Mono', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="14" font-weight="normal" xml:space="preserve">frontmatter missing required field `name`</text>
+<text x="20" y="268" fill="#c6cad4" font-family="'SF Mono', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="14" font-weight="normal" xml:space="preserve">  </text>
+<text x="36.8" y="268" fill="#f7768e" font-family="'SF Mono', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="14" font-weight="bold" xml:space="preserve">✗ </text>
+<text x="53.599999999999994" y="268" fill="#6a7080" font-family="'SF Mono', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="14" font-weight="normal" xml:space="preserve">[F3] </text>
+<text x="95.6" y="268" fill="#c6cad4" font-family="'SF Mono', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="14" font-weight="normal" xml:space="preserve">frontmatter missing required field `description`</text>
+<text x="20" y="288" fill="#c6cad4" font-family="'SF Mono', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="14" font-weight="normal" xml:space="preserve">  </text>
+<text x="36.8" y="288" fill="#e0af68" font-family="'SF Mono', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="14" font-weight="bold" xml:space="preserve">! </text>
+<text x="53.599999999999994" y="288" fill="#6a7080" font-family="'SF Mono', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="14" font-weight="normal" xml:space="preserve">[S1] </text>
+<text x="95.6" y="288" fill="#c6cad4" font-family="'SF Mono', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="14" font-weight="normal" xml:space="preserve">missing &quot;Contract&quot; section</text>
+<text x="20" y="308" fill="#c6cad4" font-family="'SF Mono', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="14" font-weight="normal" xml:space="preserve">  </text>
+<text x="36.8" y="308" fill="#e0af68" font-family="'SF Mono', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="14" font-weight="bold" xml:space="preserve">! </text>
+<text x="53.599999999999994" y="308" fill="#6a7080" font-family="'SF Mono', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="14" font-weight="normal" xml:space="preserve">[S2] </text>
+<text x="95.6" y="308" fill="#c6cad4" font-family="'SF Mono', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="14" font-weight="normal" xml:space="preserve">missing &quot;Anti-Patterns&quot; section</text>
+<text x="20" y="328" fill="#c6cad4" font-family="'SF Mono', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="14" font-weight="normal" xml:space="preserve">  </text>
+<text x="36.8" y="328" fill="#e0af68" font-family="'SF Mono', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="14" font-weight="bold" xml:space="preserve">! </text>
+<text x="53.599999999999994" y="328" fill="#6a7080" font-family="'SF Mono', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="14" font-weight="normal" xml:space="preserve">[S3] </text>
+<text x="95.6" y="328" fill="#c6cad4" font-family="'SF Mono', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="14" font-weight="normal" xml:space="preserve">missing &quot;Output Format&quot; / &quot;Output&quot; section</text>
+<text x="20" y="348" fill="#c6cad4" font-family="'SF Mono', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="14" font-weight="normal" xml:space="preserve">  </text>
+<text x="36.8" y="348" fill="#e0af68" font-family="'SF Mono', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="14" font-weight="bold" xml:space="preserve">! </text>
+<text x="53.599999999999994" y="348" fill="#6a7080" font-family="'SF Mono', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="14" font-weight="normal" xml:space="preserve">[M1] </text>
+<text x="95.6" y="348" fill="#c6cad4" font-family="'SF Mono', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="14" font-weight="normal" xml:space="preserve">skill directory not listed in manifest.json</text>
+<text x="20" y="368" fill="#c6cad4" font-family="'SF Mono', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="14" font-weight="normal" xml:space="preserve"></text>
+<text x="20" y="388" fill="#7aa2f7" font-family="'SF Mono', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="14" font-weight="normal" xml:space="preserve">root</text>
+<text x="20" y="408" fill="#c6cad4" font-family="'SF Mono', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="14" font-weight="normal" xml:space="preserve">  </text>
+<text x="36.8" y="408" fill="#e0af68" font-family="'SF Mono', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="14" font-weight="bold" xml:space="preserve">! </text>
+<text x="53.599999999999994" y="408" fill="#6a7080" font-family="'SF Mono', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="14" font-weight="normal" xml:space="preserve">[X1] </text>
+<text x="95.6" y="408" fill="#c6cad4" font-family="'SF Mono', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="14" font-weight="normal" xml:space="preserve">duplicate trigger &quot;citation audit&quot; claimed by: citation-fixer, maintain</text>
+<text x="20" y="428" fill="#c6cad4" font-family="'SF Mono', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="14" font-weight="normal" xml:space="preserve"></text>
+</svg>
