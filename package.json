@@ -1,0 +1,29 @@
+{
+  "name": "skillsmith",
+  "version": "0.1.0",
+  "description": "Lint, score, and visualize Claude Code / agent skill files",
+  "type": "module",
+  "bin": {
+    "skillsmith": "./src/cli.ts"
+  },
+  "scripts": {
+    "build": "bun build --compile --outfile bin/skillsmith src/cli.ts",
+    "test": "bun test",
+    "demo": "bun src/cli.ts lint ../gbrain/gbrain/skills && bun src/cli.ts score ../gbrain/gbrain/skills && bun src/cli.ts graph ../gbrain/gbrain/skills -o demo.html"
+  },
+  "keywords": [
+    "claude-code",
+    "agent-sdk",
+    "mcp",
+    "skills",
+    "linter"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "@types/bun": "latest",
+    "typescript": "^5.4.0"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0"
+  }
+}
